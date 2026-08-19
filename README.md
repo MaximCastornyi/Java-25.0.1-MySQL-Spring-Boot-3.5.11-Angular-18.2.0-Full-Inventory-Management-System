@@ -1,5 +1,5 @@
 
-# Java-25.0.1-MySQL-Spring-Boot-3.5.11-Angular-18.2.0-Full-Inventory-Management-System
+# Java-25.0.1-MySQL-Spring-Boot-3.5.11-Angular-18.2.0-Full-Inventory-Management-System 
 First, create a database and load all dumps into it. For all accounts and passwords, the password will be 123456789
 <br/><br/>
 <img width="1399" height="647" alt="Screenshot-2026-03-13-113347" src="https://github.com/user-attachments/assets/92c515c3-aad6-477a-96de-e76112b6dc79" />
